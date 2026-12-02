@@ -103,9 +103,6 @@ The ROM must pass the cartridge title and checksum checks in the loader. This re
 ## Disclaimer
 WinBlocks is an unofficial fan-made recreation and is not affiliated with or endorsed by Nintendo or the Tetris Company. Third-party trademarks, game artwork, original ROM content, and SDKs remain the property of their respective owners. Please dont send the ninjas to my house.
 
-## Disclaimer Part Two
-Some AI assistance was used in this project for general assistance and to help me understand parts of code.
-
 ## COLOR PALETTES (in order)
 
 ![WinBlocks](screenshots/01.png)
